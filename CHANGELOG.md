@@ -1,5 +1,18 @@
 # Changelog
 
+# [1.4.0](https://github.com/Meron-Abera/Meron-Abera.github.io/compare/v1.3.0...v1.4.0) (2026-12-29)
+
+
+### Bug Fixes
+
+* correct Smart Farm link and Hult Prize teammate wording ([664757a](https://github.com/Meron-Abera/Meron-Abera.github.io/commit/664757af626cfa1fc9d52bf20959faa928878a62))
+
+
+### Features
+
+* add FoodLens project and refresh intro and skills ([de17743](https://github.com/Meron-Abera/Meron-Abera.github.io/commit/de1774356b5cfb5e1f0075f1317d3c7d9080f3c8))
+* add MarketMind and JobHunt projects ([f7c8589](https://github.com/Meron-Abera/Meron-Abera.github.io/commit/f7c8589eee2635a053071851df7603a1eb909436))
+
 # [1.3.0](https://github.com/Meron-Abera/Meron-Abera.github.io/compare/v1.2.1...v1.3.0) (2026-06-01)
 
 
